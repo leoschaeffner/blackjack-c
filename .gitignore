@@ -1,0 +1,8 @@
+# Arquivos compilados
+*.exe
+*.obj
+*.ilk
+*.pdb
+
+# Pasta do VS Code
+.vscode/
